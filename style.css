@@ -1,15 +1,37 @@
-body{
-    color: white;
-    background-image: url(https://c4.wallpaperflare.com/wallpaper/932/490/448/kawaii-happy-halloween-anime-wallpaper-preview.jpg);
-    background-repeat: no-repeat;
-    background-size: 100%;
-    text-align: center;
+body {
+  font-family: Arial;
+  margin: 0;
+  background-color: #ffe6f0;
+  color: #333;
 }
 
-.box{
-    background-color: rgb(222, 116, 219, 80%);
-    max-width: 900px;
-    height: auto;
-    margin: auto;
-    padding: 60px;
+header {
+  background-color: pink;
+  text-align: center;
+  padding: 20px;
+}
+
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.section {
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  background-color: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+  border: 1px solid #ddd;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: pink;
 }
